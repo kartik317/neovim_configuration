@@ -22,7 +22,7 @@ The plugin list is organized under `lua/plugins/` and `lua/plugins/lsp/`.
 1. Clone this repository to your Neovim config directory:
 
    ```bash
-   git clone https://github.com/kartik317/neovim_configuration.git ~/.config/nvim
+   git clone https://github.com/kartik317/neovim_configuration ~/.config/nvim
    ```
 
 2. Open Neovim. `lazy.nvim` is bootstrapped automatically if not installed.
